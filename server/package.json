@@ -1,0 +1,23 @@
+{
+  "name": "scamshield-server",
+  "version": "1.0.0",
+  "description": "ScamShield AI Backend API & Rule-based Detection Engine",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/junnureddy1932/Scamsheild-AI.git"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "scamshield-ai",
+  "version": "1.0.0",
+  "description": "ScamShield AI — Detect. Understand. Stay Safe. Complete working MVP for online scam identification.",
+  "scripts": {
+    "server": "npm --prefix server start",
+    "server:dev": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "test": "npm --prefix server test"
+  },
+  "keywords": [
+    "scamshield",
+    "cybersecurity",
+    "phishing-detection",
+    "fraud-prevention",
+    "upi-safety",
+    "url-checker"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/junnureddy1932/Scamsheild-AI.git"
+  },
+  "bugs": {
+    "url": "https://github.com/junnureddy1932/Scamsheild-AI/issues"
+  },
+  "homepage": "https://github.com/junnureddy1932/Scamsheild-AI#readme",
+  "author": "ScamShield AI Team",
+  "license": "MIT"
+}
